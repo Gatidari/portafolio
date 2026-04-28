@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SGCP – Gestión Policial | Detalles del Proyecto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">DA<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="../index.html#proyectos">Proyectos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="project-detail-hero">
+        <div class="container">
+            <h1>SGCP – Gestión Policial</h1>
+            <p class="role">Sistema de Control y Seguimiento Policial</p>
+            <a href="../index.html#proyectos" class="btn-link"><i class="fa-solid fa-arrow-left"></i> Volver al portafolio</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="project-grid-info">
+            <div class="project-content">
+                <img src="../assets/sgcp1.png" alt="SGCP Dashboard" class="project-main-img">
+                
+                <section class="detail-section">
+                    <h2><i class="fa-solid fa-file-lines"></i> Descripción</h2>
+                    <p>SGCP es un sistema especializado diseñado para centralizar el registro y seguimiento de procedimientos policiales, detenidos y tipos de delitos. Su objetivo es garantizar la trazabilidad de cada caso y optimizar la administración de la información en comisarías.</p>
+                </section>
+
+                <section class="detail-section">
+                    <h2><i class="fa-solid fa-list-check"></i> Funcionalidades Clave</h2>
+                    <ul>
+                        <li>Registro detallado de ciudadanos detenidos.</li>
+                        <li>Clasificación y tipificación de delitos.</li>
+                        <li>Gestión de traslados y libertad.</li>
+                        <li>Auditoría de procedimientos por funcionario.</li>
+                        <li>Búsqueda avanzada de antecedentes internos.</li>
+                    </ul>
+                </section>
+
+                <section class="detail-section">
+                    <h2><i class="fa-solid fa-lightbulb"></i> Retos y Soluciones</h2>
+                    <p><strong>Reto:</strong> Lograr un flujo de estados (Detenido -> Procesado -> Liberado) coherente y blindado ante borrados accidentales.</p>
+                    <p><strong>Solución:</strong> Implementé un motor de estados controlado por la lógica de negocio en PHP, asegurando que cada movimiento se registre en un historial de auditoría inmutable.</p>
+                </section>
+            </div>
+
+            <aside class="project-sidebar">
+                <div class="sidebar-item">
+                    <h3>Tecnologías</h3>
+                    <div class="tech-stack">
+                        <span>PHP</span><span>MySQL</span><span>AdminLTE / CSS Custom</span><span>JS</span>
+                    </div>
+                </div>
+                <div class="sidebar-item">
+                    <h3>Mi Rol</h3>
+                    <p>Desarrolladora Full Stack</p>
+                </div>
+                <div class="sidebar-item">
+                    <h3>Mejoras Futuras</h3>
+                    <p>Módulo de reconocimiento biométrico y generación automática de oficios legales para fiscalía.</p>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Dariana Arnal — TSU en Informática. Hecho con <i class="fa-solid fa-heart"></i></p>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
